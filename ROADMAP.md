@@ -2,6 +2,10 @@
 
 Updated 16 November 2026. Scope: standing height and statural PHV only. Start with [the consolidated project record](PROJECT_CONTEXT.md). The [earlier roadmap](archive/ROADMAP-pre-v2.md) is preserved for history; its cephalometric and mandibular proposals are superseded.
 
+## Release update — 3 December 2026
+
+The default research interface now uses the [SLOfit pilot](SLOFIT_MODEL.md) for approximately annual measurements. V1 and v2 remain available. Mixed results on measured-data tests do not establish overall superiority, clinically useful uncertainty, or suitability for treatment decisions. The November comparisons and research milestones below remain relevant and are historical where they describe the default.
+
 ## Completed
 
 - [x] Separate calculator work from the master's thesis.
